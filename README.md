@@ -2,60 +2,65 @@
 
 ## 📌 Project Overview
 
-This project demonstrates an AI-powered YouTube Video Summarization and Question-Answering (QA) tool built using Retrieval-Augmented Generation (RAG).
+This project demonstrates an AI-powered YouTube Video Summarization and Question-Answering (QA) application using Retrieval-Augmented Generation (RAG).
 
-The application extracts information from YouTube video transcripts, processes the textual content, generates embeddings, and retrieves relevant information to answer user questions.
+The application extracts transcripts from YouTube videos, processes the text, generates vector embeddings, and retrieves relevant information to answer user queries.
 
-Using LangChain, FAISS, a Large Language Model (LLM), and Streamlit, the tool provides an interactive interface for summarizing video content and answering questions based on the transcript.
+By integrating LangChain, FAISS, Large Language Models (LLMs), and Gradio, the application enables users to summarize YouTube videos and interact with video content through natural language questions.
 
 ## 🎯 Objectives
 
 - Extract transcripts from YouTube videos.
-- Summarize video content using Large Language Models.
+- Generate concise summaries of video content.
 - Build a question-answering system using RAG.
-- Generate embeddings from transcript text.
+- Convert transcript chunks into vector embeddings.
 - Store and retrieve relevant information using FAISS.
-- Develop an interactive application using Streamlit.
+- Develop an interactive user interface using Gradio.
 
 ## 🛠️ Technologies Used
 
 - Python
 - LangChain
 - FAISS
-- Streamlit
+- Gradio
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
 - Vector Embeddings
-- YouTube Transcript Loader
+- YouTube Transcript API
 - Natural Language Processing (NLP)
 
 ## ⚙️ Project Workflow
 
-1. Input a YouTube video URL.
-2. Extract the video transcript.
-3. Split the transcript into manageable text chunks.
-4. Generate vector embeddings.
-5. Store embeddings in a FAISS vector database.
-6. Retrieve relevant transcript chunks based on user queries.
-7. Generate answers using an LLM.
-8. Display summaries and answers through Streamlit.
+1. **YouTube URL Input:** Provide the URL of the YouTube video.
+2. **Transcript Extraction:** Extract the video's transcript.
+3. **Text Splitting:** Divide the transcript into smaller, manageable chunks.
+4. **Embedding Generation:** Convert text chunks into numerical vector representations.
+5. **Vector Storage:** Store embeddings using the FAISS vector database.
+6. **Information Retrieval:** Retrieve relevant transcript chunks based on user questions.
+7. **Answer Generation:** Use an LLM to generate context-aware answers.
+8. **User Interface:** Display summaries and question-answering results using Gradio.
 
 ## 🧠 Key Concepts
 
-### Retrieval-Augmented Generation (RAG)
-RAG combines information retrieval with generative AI to produce answers grounded in retrieved contextual information.
+### 1. Retrieval-Augmented Generation (RAG)
 
-### LangChain
-A framework for building applications powered by Large Language Models.
+RAG combines information retrieval with generative AI. It retrieves relevant contextual information before generating responses using an LLM.
 
-### FAISS
-A vector similarity search library used to efficiently retrieve relevant transcript chunks.
+### 2. LangChain
 
-### Large Language Models (LLMs)
-Models capable of understanding and generating natural language responses.
+A framework for developing applications powered by Large Language Models.
 
-### Streamlit
-A Python framework used to create interactive web applications.
+### 3. FAISS
+
+A vector similarity search library used to efficiently retrieve relevant information from high-dimensional embeddings.
+
+### 4. Large Language Models (LLMs)
+
+AI models capable of understanding and generating human-like natural language responses.
+
+### 5. Gradio
+
+A Python framework used to create interactive interfaces for machine learning and AI applications.
 
 ## 📂 Repository Structure
 
@@ -92,33 +97,36 @@ cd youtube-summarizer-qa-rag
 pip install -r requirements.txt
 ```
 
-### 4. Launch the Application
+### 4. Configure API Credentials
+
+Configure the required LLM API credentials using environment variables.
+
+Do not upload API keys or secrets to GitHub.
+
+### 5. Run the Application
 
 ```bash
-streamlit run app.py
+python app.py
 ```
 
-Note: The application entry point and dependencies may vary depending on the lab implementation.
-
+The application entry point may vary depending on the original lab implementation.
 
 ## 📚 Learning Outcomes
 
 - Understanding Retrieval-Augmented Generation (RAG).
+- Extracting and processing YouTube video transcripts.
 - Building transcript-based question-answering systems.
-- Using LangChain for LLM application development.
-- Implementing vector retrieval with FAISS.
-- Developing interactive AI applications using Streamlit.
-- Understanding the fundamentals of AI-powered video summarization.
+- Working with LangChain and LLM integrations.
+- Implementing vector similarity search using FAISS.
+- Developing interactive AI applications using Gradio.
 
-
-Lab: AI-Powered YouTube Summarizer, QA Tool with RAG, LangChain, FAISS
 
 ## 👩‍💻 Author
 
-Anuksha K
+**Anuksha K**
 
 M.Tech Data Science
 
 ## 📄 Disclaimer
 
-This repository is intended for educational purposes as part of hands-on learning in Generative AI, RAG, and LangChain.
+This project is developed for educational purposes as part of hands-on learning in Generative AI, LangChain, and Retrieval-Augmented Generation.
