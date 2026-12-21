@@ -110,9 +110,6 @@ Note: The application entry point and dependencies may vary depending on the lab
 - Developing interactive AI applications using Streamlit.
 - Understanding the fundamentals of AI-powered video summarization.
 
-## 🎓 Course
-
-IBM Skills Network Labs (SN Labs)
 
 Lab: AI-Powered YouTube Summarizer, QA Tool with RAG, LangChain, FAISS
 
