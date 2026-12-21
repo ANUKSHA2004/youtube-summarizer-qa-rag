@@ -100,21 +100,6 @@ streamlit run app.py
 
 Note: The application entry point and dependencies may vary depending on the lab implementation.
 
-## 📸 Screenshots
-
-Screenshots of the application interface and output will be added here.
-
-### Application Interface
-
-![Application Interface](screenshots/app-home.png)
-
-### Video Summary
-
-![Video Summary](screenshots/video-summary.png)
-
-### Question Answering
-
-![Question Answering](screenshots/qa-results.png)
 
 ## 📚 Learning Outcomes
 
